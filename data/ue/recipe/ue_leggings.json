@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "EEE",
+  "EUE",
+  "E E"
+ ],
+ "key": {
+  "E": "minecraft:emerald_block",
+  "U": "ue:ultimate_emerald"
+ },
+ "result": {
+  "id": "ue:ue_leggings",
+  "count": 1
+ }
+}

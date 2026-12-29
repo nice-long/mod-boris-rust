@@ -1,0 +1,12 @@
+{
+ "template": "minecraft:wolf",
+ "attributes": {
+  "minecraft:movement_speed": 0.34,
+  "minecraft:attack_damage": 6.0
+ },
+ "sounds": {
+  "ambient": "boris:meow",
+  "hurt": "boris:angry",
+  "ambient_interval": 160
+ }
+}

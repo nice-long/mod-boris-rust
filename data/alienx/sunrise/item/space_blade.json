@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:netherite_sword",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:item_model": "alienx:space_blade",
+  "minecraft:item_name": {
+   "translate": "item.alienx.space_blade"
+  },
+  "!minecraft:damage_resistant": {}
+ }
+}

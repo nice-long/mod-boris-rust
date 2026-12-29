@@ -1,0 +1,10 @@
+{
+ "template": "minecraft:paper",
+ "max_stack_size": 64,
+ "components": {
+  "minecraft:item_model": "ue:ul_rod",
+  "minecraft:item_name": {
+   "translate": "item.ue.ul_rod"
+  }
+ }
+}

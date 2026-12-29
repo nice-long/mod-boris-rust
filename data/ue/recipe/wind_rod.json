@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " W ",
+  " W ",
+  " S "
+ ],
+ "key": {
+  "W": "ue:obsidian_wind_charge",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "ue:wind_rod",
+  "count": 1
+ }
+}

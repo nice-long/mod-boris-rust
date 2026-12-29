@@ -1,0 +1,35 @@
+{
+ "template": "minecraft:netherite_chestplate",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:item_model": "ue:wo_chestplate",
+  "minecraft:item_name": {
+   "translate": "item.ue.wo_chestplate"
+  },
+  "minecraft:equippable": {
+   "slot": "chest",
+   "asset_id": "ue:wo"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "boris:wo_chestplate_armor",
+    "amount": 20,
+    "operation": "add_value",
+    "slot": "chest"
+   }
+  ],
+  "minecraft:max_damage": 1320,
+  "minecraft:enchantable": {
+   "value": 25
+  },
+  "minecraft:repairable": {
+   "items": [
+    "ue:obsidian_wind_charge"
+   ]
+  },
+  "minecraft:damage_resistant": {
+   "types": "#minecraft:is_fire"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " E ",
+  "ADI",
+  " G "
+ ],
+ "key": {
+  "E": "minecraft:emerald_block",
+  "A": "minecraft:amethyst_block",
+  "D": "minecraft:diamond",
+  "I": "minecraft:iron_block",
+  "G": "minecraft:gold_block"
+ },
+ "result": {
+  "id": "ue:ultimate_emerald",
+  "count": 1
+ }
+}

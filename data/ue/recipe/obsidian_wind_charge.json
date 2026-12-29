@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "ue:wind_core",
+  "ue:obsidian_core"
+ ],
+ "result": {
+  "id": "ue:obsidian_wind_charge",
+  "count": 1
+ }
+}

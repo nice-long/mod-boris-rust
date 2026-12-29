@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "OOO",
+  "OWO",
+  "O O"
+ ],
+ "key": {
+  "O": "minecraft:obsidian",
+  "W": "ue:obsidian_wind_charge"
+ },
+ "result": {
+  "id": "ue:wo_leggings",
+  "count": 1
+ }
+}

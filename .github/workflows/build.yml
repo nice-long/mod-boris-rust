@@ -1,0 +1,30 @@
+name: Build Boris native mod
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      # Sunrise's build tool. Nếu lệnh này lỗi, thay bằng cách cài trong
+      # hướng dẫn của sunrise-org/sunrise (docs/modding native-mods).
+      - name: Install cargo-sunrise-mod
+        run: cargo install --git https://github.com/sunrise-org/sunrise cargo-sunrise-mod --locked
+
+      - name: Build .smod
+        run: cargo sunrise-mod build
+
+      - name: Upload smod
+        uses: actions/upload-artifact@v4
+        with:
+          name: boris-smod
+          path: target/sunrise-mod/*.smod

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "E E",
+  "EUE",
+  "EEE"
+ ],
+ "key": {
+  "E": "minecraft:emerald_block",
+  "U": "ue:ultimate_emerald"
+ },
+ "result": {
+  "id": "ue:ue_chestplate",
+  "count": 1
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "U  ",
+  " R ",
+  "  W"
+ ],
+ "key": {
+  "U": "ue:ue_sword_aw",
+  "W": "ue:wo_sword_aw",
+  "R": "minecraft:breeze_rod"
+ },
+ "result": {
+  "id": "ue:fuse_sword",
+  "count": 1
+ }
+}

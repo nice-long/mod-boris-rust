@@ -1,0 +1,54 @@
+{
+ "template": "minecraft:netherite_boots",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:item_model": "ue:ue_boots",
+  "minecraft:item_name": {
+   "translate": "item.ue.ue_boots"
+  },
+  "minecraft:equippable": {
+   "slot": "feet",
+   "asset_id": "ue:ue"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "boris:ue_boots_armor",
+    "amount": 6,
+    "operation": "add_value",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:movement_speed",
+    "id": "boris:ue_boots_passive_movement_speed",
+    "amount": 0.4,
+    "operation": "add_multiplied_total",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:jump_strength",
+    "id": "boris:ue_boots_passive_jump_strength",
+    "amount": 0.2,
+    "operation": "add_value",
+    "slot": "feet"
+   },
+   {
+    "type": "minecraft:safe_fall_distance",
+    "id": "boris:ue_boots_passive_safe_fall_distance",
+    "amount": 2,
+    "operation": "add_value",
+    "slot": "feet"
+   }
+  ],
+  "minecraft:max_damage": 1443,
+  "minecraft:enchantable": {
+   "value": 25
+  },
+  "minecraft:repairable": {
+   "items": [
+    "ue:ultimate_emerald"
+   ]
+  },
+  "!minecraft:damage_resistant": {}
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "O O",
+  "OWO",
+  "OOO"
+ ],
+ "key": {
+  "O": "minecraft:obsidian",
+  "W": "ue:obsidian_wind_charge"
+ },
+ "result": {
+  "id": "ue:wo_chestplate",
+  "count": 1
+ }
+}

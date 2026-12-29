@@ -1,0 +1,10 @@
+{
+ "template": "minecraft:paper",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:item_model": "boris:mood_tester",
+  "minecraft:item_name": {
+   "translate": "item.boris.mood_tester"
+  }
+ }
+}

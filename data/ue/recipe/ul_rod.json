@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "minecraft:stick",
+  "minecraft:blaze_rod",
+  "ue:wind_rod"
+ ],
+ "result": {
+  "id": "ue:ul_rod",
+  "count": 1
+ }
+}

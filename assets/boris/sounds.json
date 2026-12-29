@@ -1,0 +1,12 @@
+{
+ "meow": {
+  "sounds": [
+   "boris:boris_meow"
+  ]
+ },
+ "angry": {
+  "sounds": [
+   "boris:boris_angry"
+  ]
+ }
+}

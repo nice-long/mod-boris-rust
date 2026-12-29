@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " C ",
+  "CNC",
+  " C "
+ ],
+ "key": {
+  "C": "minecraft:crying_obsidian",
+  "N": "minecraft:netherite_ingot"
+ },
+ "result": {
+  "id": "ue:obsidian_core",
+  "count": 1
+ }
+}

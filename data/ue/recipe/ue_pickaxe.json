@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "EUE",
+  " B ",
+  " B "
+ ],
+ "key": {
+  "E": "minecraft:emerald_block",
+  "U": "ue:ultimate_emerald",
+  "B": "minecraft:blaze_rod"
+ },
+ "result": {
+  "id": "ue:ue_pickaxe",
+  "count": 1
+ }
+}

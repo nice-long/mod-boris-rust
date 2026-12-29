@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " W ",
+  "WDW",
+  " W "
+ ],
+ "key": {
+  "W": "minecraft:wind_charge",
+  "D": "minecraft:diamond"
+ },
+ "result": {
+  "id": "ue:wind_core",
+  "count": 1
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "template": "minecraft:netherite_helmet",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:item_model": "ue:ue_helmet",
+  "minecraft:item_name": {
+   "translate": "item.ue.ue_helmet"
+  },
+  "minecraft:equippable": {
+   "slot": "head",
+   "asset_id": "ue:ue"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "boris:ue_helmet_armor",
+    "amount": 6,
+    "operation": "add_value",
+    "slot": "head"
+   },
+   {
+    "type": "minecraft:block_break_speed",
+    "id": "boris:ue_helmet_passive_block_break_speed",
+    "amount": 0.6,
+    "operation": "add_multiplied_total",
+    "slot": "head"
+   },
+   {
+    "type": "minecraft:attack_speed",
+    "id": "boris:ue_helmet_passive_attack_speed",
+    "amount": 0.3,
+    "operation": "add_multiplied_total",
+    "slot": "head"
+   }
+  ],
+  "minecraft:max_damage": 1221,
+  "minecraft:enchantable": {
+   "value": 25
+  },
+  "minecraft:repairable": {
+   "items": [
+    "ue:ultimate_emerald"
+   ]
+  },
+  "!minecraft:damage_resistant": {}
+ }
+}

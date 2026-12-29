@@ -1,0 +1,35 @@
+{
+ "template": "minecraft:netherite_leggings",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:item_model": "ue:wo_leggings",
+  "minecraft:item_name": {
+   "translate": "item.ue.wo_leggings"
+  },
+  "minecraft:equippable": {
+   "slot": "legs",
+   "asset_id": "ue:wo"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "boris:wo_leggings_armor",
+    "amount": 15,
+    "operation": "add_value",
+    "slot": "legs"
+   }
+  ],
+  "minecraft:max_damage": 1238,
+  "minecraft:enchantable": {
+   "value": 25
+  },
+  "minecraft:repairable": {
+   "items": [
+    "ue:obsidian_wind_charge"
+   ]
+  },
+  "minecraft:damage_resistant": {
+   "types": "#minecraft:is_fire"
+  }
+ }
+}

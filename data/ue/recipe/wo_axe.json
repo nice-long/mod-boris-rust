@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " OW",
+  " BO",
+  " B "
+ ],
+ "key": {
+  "O": "minecraft:obsidian",
+  "W": "ue:obsidian_wind_charge",
+  "B": "minecraft:blaze_rod"
+ },
+ "result": {
+  "id": "ue:wo_axe",
+  "count": 1
+ }
+}

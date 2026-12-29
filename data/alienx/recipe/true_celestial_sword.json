@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": "alienx:space_upgrade",
+ "base": "alienx:celestialsapien_sword",
+ "addition": "minecraft:netherite_ingot",
+ "result": {
+  "id": "alienx:true_celestial_sword",
+  "count": 1
+ }
+}
