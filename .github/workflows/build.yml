@@ -15,10 +15,8 @@ jobs:
         with:
           targets: wasm32-unknown-unknown
 
-      # Sunrise's build tool. Nếu lệnh này lỗi, thay bằng cách cài trong
-      # hướng dẫn của sunrise-org/sunrise (docs/modding native-mods).
       - name: Install cargo-sunrise-mod
-        run: cargo install --git https://github.com/sunrise-org/sunrise cargo-sunrise-mod --locked
+        run: cargo install --git https://github.com/sunrise-org/sunrise --rev 7163ea0a45a714d5a1714f4d4e87536c6f0bb67f cargo-sunrise-mod --locked
 
       - name: Build .smod
         run: cargo sunrise-mod build
