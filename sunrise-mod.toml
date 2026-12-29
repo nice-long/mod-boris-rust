@@ -8,3 +8,6 @@ side = "both"
 capabilities = ["registries"]
 namespaces = ["ue", "alienx"]
 
+[native]
+game = "26.3"
+sunrise = "7163ea0a45a714d5a1714f4d4e87536c6f0bb67f"
